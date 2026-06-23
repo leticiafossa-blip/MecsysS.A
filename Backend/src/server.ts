@@ -18,7 +18,6 @@ app.get('/os', authenticateToken, getAllOS);
 app.post('/os', authenticateToken, createOS);
 app.put('/os/:id/status', authenticateToken, updateOSStatus);
 
-// 👇 Rota de exclusão garantida aqui 👇
 app.delete('/os/:id', authenticateToken, deleteOS); 
 
 const PORT = 3000;
